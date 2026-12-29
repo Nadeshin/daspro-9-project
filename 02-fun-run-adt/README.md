@@ -1,7 +1,7 @@
 # Fun Run — ADT
 
 ## Tujuan
-Satu model struct KegiatanLari dipakai untuk banyak anggota/hari circle lari.
+Satu model struct KEGIATAN_LARI dipakai untuk banyak anggota/hari circle lari.
 
 ## Ketentuan yang dipenuhi
 - Mengikuti studi kasus pada gambar ketentuan dan pola **Analisis Dulu, Baru Coding**: Masalah → Analisis Data → Rancang Algoritma/Flowchart → Notasi/Pseudocode → Coding → Output.
@@ -12,7 +12,7 @@ Satu model struct KegiatanLari dipakai untuk banyak anggota/hari circle lari.
 Field gambar: nama, hari, waktuBerangkat, waktuFinish, durasi, jarak, catatan. Contoh Nadia Senin/Rabu/Jumat menghasilkan 1700, 1750, 1800 detik.
 
 ## Algoritma ringkas
-Buat struct Jam dan KegiatanLari → input data (maks. 15 = 5 anggota × 3 hari) → hitung durasi → tampilkan → rata-rata per nama.
+Buat struct JAM dan KEGIATAN_LARI → input data (maks. 15 = 5 anggota × 3 hari) → hitung durasi → tampilkan → rata-rata per nama.
 
 ## Cara menjalankan
 ```bash
