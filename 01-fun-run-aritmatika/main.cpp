@@ -8,11 +8,11 @@ using namespace std;
 int main(){
     string hari[5]={"Senin","Selasa","Rabu","Kamis","Jumat"};
     int totalDetik=0,i=0;
-    cout<<"=== LAPORAN RUNNING NADIA (SENIN-JUMAT) ===\n";
+    cout<<"=== LAPORAN RUNNING NADIA (SENIN-JUMAT) ==="<<endl;
     while(i<5){
         int jamBerangkat,menitBerangkat,detikBerangkat,jamFinish,menitFinish,detikFinish;
         double jarak;
-        cout<<"\n"<<hari[i]<<"\nWaktu berangkat (jam menit detik): ";
+        cout<<endl<<hari[i]<<endl<<"Waktu berangkat (jam menit detik): ";
         cin>>jamBerangkat>>menitBerangkat>>detikBerangkat;
         cout<<"Waktu finish    (jam menit detik): ";
         cin>>jamFinish>>menitFinish>>detikFinish;
@@ -23,14 +23,14 @@ int main(){
         totalDetik=totalDetik+durasiDetik;
         cout<<"Durasi "<<hari[i]<<": "<<setw(2)<<setfill('0')<<durasiDetik/3600<<":"
             <<setw(2)<<(durasiDetik%3600)/60<<":"<<setw(2)<<durasiDetik%60
-            <<" ("<<durasiDetik<<" detik, "<<fixed<<setprecision(1)<<jarak<<" km)\n";
+            <<" ("<<durasiDetik<<" detik, "<<fixed<<setprecision(1)<<jarak<<" km)"<<endl;
         cout<<setfill(' ');
         i=i+1;
     }
     int rataRataDetik=totalDetik/5;
-    cout<<"\nTotal durasi : "<<totalDetik<<" detik\n";
+    cout<<endl<<"Total durasi : "<<totalDetik<<" detik"<<endl;
     cout<<"Rata-rata    : "<<rataRataDetik<<" detik = "
         <<setw(2)<<setfill('0')<<rataRataDetik/3600<<":"
-        <<setw(2)<<(rataRataDetik%3600)/60<<":"<<setw(2)<<rataRataDetik%60<<"\n";
+        <<setw(2)<<(rataRataDetik%3600)/60<<":"<<setw(2)<<rataRataDetik%60<<endl;
     return 0;
 }

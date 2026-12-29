@@ -15,7 +15,7 @@ int main(){
         {"Laksmiya","Asics",105,"Black Orange",38,1250000}
     };
     int pilihan,i=0;bool ketemu=false;
-    cout<<"Cari berdasarkan:\n1. Nomor sepatu\n2. Nama anggota\nPilihan: ";cin>>pilihan;
+    cout<<"Cari berdasarkan:"<<endl<<"1. Nomor sepatu"<<endl<<"2. Nama anggota"<<endl<<"Pilihan: ";cin>>pilihan;
     if(pilihan==1){
         int nomorDicari;cout<<"Nomor yang dicari: ";cin>>nomorDicari;
         while(i<5&&ketemu==false){
@@ -26,12 +26,12 @@ int main(){
         while(i<5&&ketemu==false){
             if(sepatu[i].nama==namaDicari)ketemu=true;else i=i+1;
         }
-    }else{cout<<"Pilihan tidak ada.\n";return 0;}
+    }else{cout<<"Pilihan tidak ada."<<endl;return 0;}
     if(ketemu){
-        cout<<"Data ditemukan pada indeks "<<i<<":\n";
+        cout<<"Data ditemukan pada indeks "<<i<<":"<<endl;
         cout<<sepatu[i].nama<<" | "<<sepatu[i].merk<<" | "<<sepatu[i].nomor<<" | "
             <<sepatu[i].warna<<" | ukuran "<<sepatu[i].ukuran<<" | Rp "
-            <<fixed<<setprecision(0)<<sepatu[i].harga<<"\n";
-    }else cout<<"Data tidak ditemukan.\n";
+            <<fixed<<setprecision(0)<<sepatu[i].harga<<endl;
+    }else cout<<"Data tidak ditemukan."<<endl;
     return 0;
 }

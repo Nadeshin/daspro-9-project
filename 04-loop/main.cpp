@@ -6,7 +6,7 @@
 using namespace std;
 int main(){
     int pilihan;
-    cout<<"=== LATIHAN LOOP ===\n1. Pola angka\n2. Pendataan nilai mahasiswa\n3. Biro jodoh digital\nPilihan: ";
+    cout<<"=== LATIHAN LOOP ==="<<endl<<"1. Pola angka"<<endl<<"2. Pendataan nilai mahasiswa"<<endl<<"3. Biro jodoh digital"<<endl<<"Pilihan: ";
     cin>>pilihan;
     if(pilihan==1){
         int N,baris=1,kolom;
@@ -14,25 +14,25 @@ int main(){
         while(baris<=N){
             kolom=1;
             do{cout<<kolom;kolom=kolom+1;}while(!(kolom>baris));
-            cout<<"\n";baris=baris+1;
+            cout<<endl;baris=baris+1;
         }
     }else if(pilihan==2){
         int N,i=1;char pilihanLanjut='Y';
         cout<<"Jumlah mahasiswa: ";cin>>N;
         while((i<=N)&&(pilihanLanjut=='Y'||pilihanLanjut=='y')){
             string nama,status;double nilai,kehadiran;
-            cout<<"--------------------------------\nMahasiswa ke-"<<i<<"\nNama mahasiswa: ";cin>>nama;
+            cout<<"--------------------------------"<<endl<<"Mahasiswa ke-"<<i<<endl<<"Nama mahasiswa: ";cin>>nama;
             do{
                 cout<<"Nilai ujian (0-100): ";cin>>nilai;
-                if(nilai<0||nilai>100)cout<<"Nilai tidak valid. Masukkan ulang.\n";
+                if(nilai<0||nilai>100)cout<<"Nilai tidak valid. Masukkan ulang."<<endl;
             }while(!((nilai>=0)&&(nilai<=100)));
             cout<<"Kehadiran (%): ";cin>>kehadiran;
             if((nilai>=75)&&(kehadiran>=80))status="LULUS";else status="TIDAK LULUS";
-            cout<<"Status: "<<status<<"\n";
+            cout<<"Status: "<<status<<endl;
             i=i+1;
             if(i<=N){cout<<"Input mahasiswa berikutnya? (Y/T): ";cin>>pilihanLanjut;}
         }
-        cout<<"Pendataan selesai\n";
+        cout<<"Pendataan selesai"<<endl;
     }else if(pilihan==3){
         string namaPengguna,hobiPengguna,komunikasiPengguna;
         int jumlahCalon,i=1;char lanjut='Y';
@@ -42,7 +42,7 @@ int main(){
         cout<<"Jumlah calon: ";cin>>jumlahCalon;
         while((i<=jumlahCalon)&&(lanjut=='Y'||lanjut=='y')){
             string namaCalon,hobiCalon,komunikasiCalon,toleransi,status;
-            cout<<"\nCalon ke-"<<i<<"\nNama calon: ";cin>>namaCalon;
+            cout<<endl<<"Calon ke-"<<i<<endl<<"Nama calon: ";cin>>namaCalon;
             do{cout<<"Hobi calon (Membaca/Olahraga/Musik): ";cin>>hobiCalon;}
             while(!(hobiCalon=="Membaca"||hobiCalon=="Olahraga"||hobiCalon=="Musik"));
             do{cout<<"Komunikasi calon (Terbuka/Tenang): ";cin>>komunikasiCalon;}
@@ -52,11 +52,11 @@ int main(){
             if(((hobiCalon==hobiPengguna)&&(komunikasiCalon==komunikasiPengguna))||
                ((hobiCalon==hobiPengguna)&&(toleransi=="Ya")))status="Direkomendasikan";
             else status="Belum Cocok";
-            cout<<"Hasil: "<<status<<"\n";
+            cout<<"Hasil: "<<status<<endl;
             i=i+1;
             if(i<=jumlahCalon){cout<<"Periksa calon berikutnya? (Y/T): ";cin>>lanjut;}
         }
-        cout<<"Pencarian selesai\n";
-    }else cout<<"Pilihan tidak ada.\n";
+        cout<<"Pencarian selesai"<<endl;
+    }else cout<<"Pilihan tidak ada."<<endl;
     return 0;
 }

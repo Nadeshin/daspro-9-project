@@ -25,15 +25,15 @@ int main(){
     int totalDetik=0,i=0;
     while(i<5){
         Jam berangkat,finish;double jarak;
-        cout<<"\n"<<hari[i]<<"\nBerangkat (jam menit detik): ";cin>>berangkat.jam>>berangkat.menit>>berangkat.detik;
+        cout<<endl<<hari[i]<<endl<<"Berangkat (jam menit detik): ";cin>>berangkat.jam>>berangkat.menit>>berangkat.detik;
         cout<<"Finish    (jam menit detik): ";cin>>finish.jam>>finish.menit>>finish.detik;
         cout<<"Jarak (km): ";cin>>jarak;
         int durasi=hitungDurasi(berangkat,finish);
         totalDetik=totalDetik+durasi;
-        cout<<"Durasi: "<<formatWaktu(durasi)<<" | pace "<<fixed<<setprecision(2)<<hitungPace(durasi,jarak)<<" menit/km\n";
+        cout<<"Durasi: "<<formatWaktu(durasi)<<" | pace "<<fixed<<setprecision(2)<<hitungPace(durasi,jarak)<<" menit/km"<<endl;
         i=i+1;
     }
     int rataRata=hitungRataRata(totalDetik,5);
-    cout<<"\nTotal: "<<totalDetik<<" detik\nRata-rata: "<<rataRata<<" detik = "<<formatWaktu(rataRata)<<"\n";
+    cout<<endl<<"Total: "<<totalDetik<<" detik"<<endl<<"Rata-rata: "<<rataRata<<" detik = "<<formatWaktu(rataRata)<<endl;
     return 0;
 }

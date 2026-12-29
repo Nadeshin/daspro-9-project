@@ -11,7 +11,7 @@ void tampil(Sepatu sepatu[5]){
     while(i<5){
         cout<<i<<" | "<<sepatu[i].nama<<" | "<<sepatu[i].merk<<" | "<<sepatu[i].nomor
             <<" | "<<sepatu[i].warna<<" | "<<sepatu[i].ukuran<<" | Rp "
-            <<fixed<<setprecision(0)<<sepatu[i].harga<<"\n";
+            <<fixed<<setprecision(0)<<sepatu[i].harga<<endl;
         i=i+1;
     }
 }
@@ -23,7 +23,7 @@ int main(){
         {"Zulaeka","Puma",104,"Mint",36,1000000},
         {"Laksmiya","Asics",105,"Black Orange",38,1250000}
     };
-    cout<<"=== SEBELUM SORTING ===\n";tampil(sepatu);
+    cout<<"=== SEBELUM SORTING ==="<<endl;tampil(sepatu);
     int i=0;
     while(i<4){
         int j=0;
@@ -35,6 +35,6 @@ int main(){
         }
         i=i+1;
     }
-    cout<<"\n=== SESUDAH SORTING HARGA TERKECIL KE TERBESAR ===\n";tampil(sepatu);
+    cout<<endl<<"=== SESUDAH SORTING HARGA TERKECIL KE TERBESAR ==="<<endl;tampil(sepatu);
     return 0;
 }
